@@ -1,0 +1,95 @@
+{
+  "project": "guardrailed-multi-agent-data-science",
+  "dataset": "Titanic",
+  "seed": 42,
+  "agents": {
+    "loader": "GO",
+    "splitter": "GO",
+    "modeler": "GO",
+    "evaluator": "GO"
+  },
+  "source": "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/titanic.csv",
+  "dropped_leakage_columns": [
+    "alive"
+  ],
+  "split": {
+    "sizes": {
+      "train": 534,
+      "validation": 178,
+      "test": 179
+    },
+    "class_proportions": {
+      "train": 0.3838951310861423,
+      "validation": 0.38202247191011235,
+      "test": 0.3854748603351955
+    },
+    "disjoint": true,
+    "fingerprints": {
+      "train": "849439d18eb53e39",
+      "validation": "2fa4cfa7944d0cb4",
+      "test": "fe110e2ab2da89cd"
+    }
+  },
+  "baseline_validation": {
+    "accuracy": 0.6179775280898876,
+    "balanced_accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.5,
+    "pr_auc": 0.38202247191011235,
+    "brier_score": 0.38202247191011235,
+    "confusion_matrix": [
+      [
+        110,
+        0
+      ],
+      [
+        68,
+        0
+      ]
+    ]
+  },
+  "candidate_validation": {
+    "accuracy": 0.8258426966292135,
+    "balanced_accuracy": 0.8197860962566845,
+    "precision": 0.7605633802816901,
+    "recall": 0.7941176470588235,
+    "f1": 0.7769784172661871,
+    "roc_auc": 0.8836229946524063,
+    "pr_auc": 0.8572031381430499,
+    "brier_score": 0.1286990606490151,
+    "confusion_matrix": [
+      [
+        93,
+        17
+      ],
+      [
+        14,
+        54
+      ]
+    ]
+  },
+  "honest_holdout": {
+    "accuracy": 0.8268156424581006,
+    "balanced_accuracy": 0.813175230566535,
+    "precision": 0.7878787878787878,
+    "recall": 0.7536231884057971,
+    "f1": 0.7703703703703704,
+    "roc_auc": 0.855467720685112,
+    "pr_auc": 0.8135179998490636,
+    "brier_score": 0.1355281638314581,
+    "confusion_matrix": [
+      [
+        96,
+        14
+      ],
+      [
+        17,
+        52
+      ]
+    ]
+  },
+  "test_used_for_selection": false,
+  "final_verdict": "GO"
+}
